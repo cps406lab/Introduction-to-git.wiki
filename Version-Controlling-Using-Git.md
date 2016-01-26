@@ -13,7 +13,7 @@ Get a basic idea about how git works by completing all the challenges from [here
 
 ### Some basic git commands
 
-**You can use terminal on mac and git-bash on windows**
+*You can use terminal on mac and git-bash on windows*
 #### To set your name and email
 ```
 git config --global user.name “John Doe”
