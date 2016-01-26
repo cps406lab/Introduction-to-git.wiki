@@ -41,7 +41,7 @@ Go to your project directory
 ```
 git init
 ```
-#### To put your local repo in github
+#### To add your local repo to remote
 ```
 git remote add origin <remote repository URL>
 ```
