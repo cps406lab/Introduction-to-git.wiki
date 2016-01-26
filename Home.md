@@ -25,6 +25,8 @@ Zenhub is a SE tool that helps you manage your project
 
 [Zenhub](https://www.zenhub.io/)
 
+### If you don't like using the command line for Git
+Use [https://www.sourcetreeapp.com](https://www.sourcetreeapp.com) GUI. Even the command line lovers find the tool useful
 
 ### Some basic git commands
 
