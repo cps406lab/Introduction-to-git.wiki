@@ -16,6 +16,16 @@ To create a student account, [Click here](https://education.github.com/)
 ### Complete the git challenge 
 Get a basic idea about how git works by completing all the challenges from [here](https://try.github.io/levels/1/challenges/1) (it will only take 15-20 minutes)
 
+### Explore Issue section on your github
+Issue is a powerful tool to not only manage your bugs but also tasks, milestones, todos and a lot of other things related to your project. You must create 1 issue/requirement for your cps406 project.
+[More here](https://guides.github.com/features/issues/) 
+
+### Add zenhub to your github account
+Zenhub is a SE tool that helps you manage your project
+
+[Zenhub](https://www.zenhub.io/)
+
+
 ### Some basic git commands
 
 *You can use terminal on mac and git-bash on windows*
@@ -63,8 +73,3 @@ git pull origin master
 ```
 git push origin master
 ```
-
-### Add zenhub to your github account
-Zenhub is a SE tool that helps you manage your project
-
-[Zenhub](https://www.zenhub.io/)
