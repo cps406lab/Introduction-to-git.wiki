@@ -1,4 +1,10 @@
-Welcome to Introduction-to-git wiki!
+Welcome to Introduction-to-git wiki! 
+* Each team will have a git repository to manage the source code and upload deliverable
+* The Team Leader will be responsible for overall management of the team repo
+* Every team member must have a github account and should be added to the repo as a contributor by the team leader
+* Instructor and TAs should also be added to the repo by the Team Leader
+* Git Commit time will be used to check the submission time
+
 ### Create a student github account
 It will take few days to create. However, you will be able to create 5 private repos (which you can not with a free account)
 
@@ -45,7 +51,7 @@ git add .
 ```
 git commit -m "put your commit message here"
 ```
-##### To view status of the current files in your repo
+#### To view status of the current files in your repo
 ```
 git status
 ```
@@ -57,3 +63,7 @@ git pull origin master
 ```
 git push origin master
 ```
+
+### Add zenhub to your github account
+Zenhub is a SE tool that helps you manage your project
+[Zenhub](https://www.zenhub.io/)
