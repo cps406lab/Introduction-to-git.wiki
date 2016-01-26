@@ -13,16 +13,20 @@ Get a basic idea about how git works by completing all the challenges from [here
 
 ### Some basic git commands
 
-** you can use terminal on mac and git-bash on windows **
+**You can use terminal on mac and git-bash on windows**
+#### To set your name and email
+```
+git config --global user.name “John Doe”
+git config --global user.email johndoe@ryerson.ca
+```
 #### To initialize a local repository
 Go to your project directory
 ```
 git init
 ```
-#### To set your name and email
+#### To put your local repo in github
 ```
-git config --global user.name “John Doe”
-git config --global user.email johndoe@ryerson.ca
+git remote add origin <remote repository URL>
 ```
 #### To create a local copy of a remote repo
 ```
