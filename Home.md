@@ -6,7 +6,7 @@ Welcome to Introduction-to-git wiki!
 * Git Commit time will be used to check the submission time
 
 ### Create a student github account
-It will take few days to create. However, you will be able to create 5 private repos (which you can not with a free account)
+You will be able to create 5 private repositories (which you can not with a free account)
 
 To create a student account, [Click here](https://education.github.com/)
 
